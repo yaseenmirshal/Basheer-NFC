@@ -22,6 +22,14 @@ export default function Home() {
         <p className="text-gray-300 text-base">Managing Director</p>
       </div>
 
+      <a
+  href="/vcard.vcf"
+  download
+  className="mt-6 px-6 py-2 bg-[#FFD700] text-[#1E1B2E] rounded-full font-semibold shadow-md hover:bg-white transition"
+>
+  Save Contact
+</a>
+
       {/* Social Icons */}
       <div className="flex flex-wrap justify-center gap-4 mt-6">
         {[
